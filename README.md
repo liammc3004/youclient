@@ -27,9 +27,11 @@ Without the official bundle the patch still applies and is always on.
 ## Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/liammc3004/youclient/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-The list of patches is added here when the first release is created.
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**YouTube**](PATCHES.md#youtube-comgoogleandroidyoutube) | 1 | `experimental 21.47.483`, `experimental 21.46.524`, `experimental 21.45.90`, `21.35.448`, `21.30.216` | [`com.google.android.youtube`](https://play.google.com/store/apps/details?id=com.google.android.youtube) |
 <!-- PATCHES_END -->
 
 ## Remove strip above player
